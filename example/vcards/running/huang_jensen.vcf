@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jensen Huang
+N:Huang;Jen-Hsun;;;
+ADR;TYPE=work:;;1 Tensor Terrace;Santa Clara;CA;95051;USA
+TEL;TYPE=work,voice:+1 555 0108
+EMAIL;TYPE=work:jensen.huang@example.com
+BDAY:1963-02-17
+ORG:NVIDIA
+NOTE:Synthetic example contact—not real contact data.\nCo-founder of NVIDIA.
+END:VCARD

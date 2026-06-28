@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Bill Gates
+N:Gates;William;Henry;;
+ADR;TYPE=work:;;1 Synthetic Way;Seattle;WA;98109;USA
+TEL;TYPE=work,voice:+1 555 0101
+EMAIL;TYPE=work:bill.gates@example.com
+BDAY:1955-10-28
+ORG:Bill & Melinda Gates Foundation
+NOTE:Synthetic example contact—not real contact data.\nCo-founder of Microsoft.
+END:VCARD

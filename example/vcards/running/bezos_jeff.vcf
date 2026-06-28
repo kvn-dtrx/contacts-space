@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jeff Bezos
+N:Bezos;Jeffrey;Preston;;
+ADR;TYPE=work:;;1 Parcel Plaza;Seattle;WA;98109;USA
+TEL;TYPE=work,voice:+1 555 0104
+EMAIL;TYPE=work:jeff.bezos@example.com
+BDAY:1964-01-12
+ORG:Amazon
+NOTE:Synthetic example contact—not real contact data.\nAlso founded Blue Origin.
+END:VCARD

@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Elon Musk
+N:Musk;Elon;Reeve;;
+ADR;TYPE=work:;;1 Rocket Road;Austin;TX;78725;USA
+TEL;TYPE=work,voice:+1 555 0103
+EMAIL;TYPE=work:elon.musk@example.com
+BDAY:1971-06-28
+ORG:Tesla
+NOTE:Synthetic example contact—not real contact data.\nAlso of SpaceX fame.
+END:VCARD

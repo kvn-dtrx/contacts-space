@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Larry Page
+N:Page;Lawrence;Edward;;
+ADR;TYPE=work:;;1 Pagerank Place;Palo Alto;CA;94301;USA
+TEL;TYPE=work,voice:+1 555 0109
+EMAIL;TYPE=work:larry.page@example.com
+BDAY:1973-03-26
+ORG:Alphabet
+NOTE:Synthetic example contact—not real contact data.\nCo-founder of Google.
+END:VCARD

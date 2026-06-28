@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Sam Altman
+N:Altman;Samuel;Harris;;
+ADR;TYPE=work:;;1 Prompt Promenade;San Francisco;CA;94110;USA
+TEL;TYPE=work,voice:+1 555 0106
+EMAIL;TYPE=work:sam.altman@example.com
+BDAY:1985-04-22
+ORG:OpenAI
+NOTE:Synthetic example contact—not real contact data.\nCEO of OpenAI.
+END:VCARD

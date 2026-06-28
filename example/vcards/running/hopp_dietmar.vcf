@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Dietmar Hopp
+N:Hopp;Dietmar;;;
+ADR;TYPE=work:;;1 Beispielallee;Walldorf;;69190;Deutschland
+TEL;TYPE=work,voice:+49 555 0107
+EMAIL;TYPE=work:dietmar.hopp@example.com
+BDAY:1940-04-26
+ORG:SAP
+NOTE:Synthetic example contact—not real contact data.\nCo-founder of SAP.
+END:VCARD

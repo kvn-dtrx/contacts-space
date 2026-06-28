@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Steve Jobs
+N:Jobs;Steven;Paul;;
+ADR;TYPE=work:;;1 Garage Gasse;Los Altos;CA;94022;USA
+TEL;TYPE=work,voice:+1 555 0111
+EMAIL;TYPE=work:steve.jobs@example.com
+BDAY:1955-02-24
+DEATHPLACE:Palo Alto, CA, USA
+DEATHDATE:2011-10-05
+ORG:Apple
+NOTE:Synthetic example contact—not real contact data.\nCo-founder of Apple.
+END:VCARD

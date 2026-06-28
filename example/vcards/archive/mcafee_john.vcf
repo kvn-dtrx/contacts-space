@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:John McAfee
+N:McAfee;John;David;;
+ADR;TYPE=work:;;1 Antivirus Allee;Santa Clara;CA;95054;USA
+TEL;TYPE=work,voice:+1 555 0112
+EMAIL;TYPE=work:john.mcafee@example.com
+BDAY:1945-09-18
+DEATHPLACE:Barcelona, Spain
+DEATHDATE:2021-06-23
+ORG:McAfee Associates
+NOTE:Synthetic example contact—not real contact data.\nFounder of the McAfee antivirus company.
+END:VCARD
