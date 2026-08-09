@@ -1,3 +1,9 @@
+# ---
+# title: Gitignore for Contacts Space
+# ---
+
+# ---
+
 # Base
 
 # macOS
@@ -26,6 +32,7 @@ Thumbs.db
 
 # Logs and temporary files
 *.bak
+*.bak[0-9]*
 *.log
 *.swo
 *.swp
@@ -34,4 +41,3 @@ log/
 logs/
 tmp/
 build/**
-!build/.gitkeep

@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 
 # ---
-# description:
+# description: >-
 #   Sorts keys in vCard files according to the canonical field order
 # ---
 

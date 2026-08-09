@@ -1,12 +1,12 @@
 # ---
-# title: Makefile for contact-management
+# title: Makefile for contacts-space
 # ---
 
 # ---
 
 # Location of the private vCard collection (holds running/ and archive/).
 # Kept in a separate, private repository. Override per invocation or via env:
-#   make add CONTACTS_DIR=/path/to/my-contacts-data/vcf
+#   make add CONTACTS_DIR=/path/to/contacts/vcf
 CONTACTS_DIR ?= data/vcf
 
 .PHONY: help purge add sync sort

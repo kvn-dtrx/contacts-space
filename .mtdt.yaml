@@ -1,7 +1,13 @@
 project:
-  name: Contact Management
-  description: Collection of tools for managing contacts
-  github: null
+  id: 27aee943-830a-4a07-a07a-6c39cf29fb7b
+  name: Contacts Space
+  description: >-
+    Collection of tools for managing contacts
   authors:
     - name: Kvn Dtrx
       mail: kvn.dtrx+git@protonmail.ch
+  license: null
+forges:
+  github:
+    url: null
+    visibility: null

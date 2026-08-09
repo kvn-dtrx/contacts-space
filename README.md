@@ -1,17 +1,21 @@
-# Contact Management
+# Contacts Space
 
 ## Synopsis
 
-In diesem Repositorium verwaltet der Autor sein elektronisches Adressbuch. 
+Workspace repository for tooling around the `contacts` data stem. Private
+contact data (vCards, calling cards) lives in the separate `contacts`
+repository and is not versioned here.
 
-Jede (natürliche oder juristische) Person ist durch genau eine vCard-Datei repräsentiert. Lässt sich eine regelmäßige Kommunikation mit einer Person behaupten, befindet sich die korrespondierende Datei im Unterordner `running/`, andernfalls in `archive/`.
+Jede (natürliche oder juristische) Person ist durch genau eine vCard-Datei
+repräsentiert. Lässt sich eine regelmäßige Kommunikation mit einer Person
+behaupten, befindet sich die korrespondierende Datei im Unterordner
+`running/`, andernfalls in `archive/`.
 
 ## Architektur
 
-Dieses Repositorium enthält ausschließlich das **Werkzeug** zur
-Kontaktverwaltung (Makefile, Skripte, Dokumentation). Die **privaten
-Kontaktdaten** (vCards, Visitenkarten) liegen in einem *separaten, privaten*
-Repositorium und werden hier nicht versioniert.
+Dieses Repositorium enthält das **Workspace-Werkzeug** zur Kontaktverwaltung
+(Makefile, Skripte, Dokumentation). Die **privaten Kontaktdaten** liegen in
+`contacts`.
 
 Das Werkzeug erfährt den Ort der privaten Daten über die Variable
 `CONTACTS_DIR`, welche auf den Ordner mit den Unterordnern `running/` und
@@ -19,10 +23,10 @@ Das Werkzeug erfährt den Ort der privaten Daten über die Variable
 
 ```sh
 # Einmalig pro Aufruf:
-make add CONTACTS_DIR=/pfad/zu/my-contacts-data/vcf
+make add CONTACTS_DIR=/pfad/zu/contacts/vcf
 
 # Oder dauerhaft via Umgebungsvariable:
-export CONTACTS_DIR=/pfad/zu/my-contacts-data/vcf
+export CONTACTS_DIR=/pfad/zu/contacts/vcf
 make sync
 ```
 

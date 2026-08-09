@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 
 # ---
-# description: |
+# description: >-
 #   Splits multi-vCard VCF files into individual files
 # ---
 

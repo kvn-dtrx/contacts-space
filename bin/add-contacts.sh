@@ -1,8 +1,10 @@
 #!/usr/bin/env sh
 
 # ---
-# description:
+# description: >-
 #   Adds contacts from a file to the Apple address book
+# ---
+
 # ---
 
 # NOTE: AppleScripts require true files as argument—process substitution will not work
