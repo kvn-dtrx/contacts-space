@@ -4,6 +4,8 @@
 
 # ---
 
+# dia:begin gitignore/base.ignore
+
 # Base
 
 # macOS
@@ -41,3 +43,8 @@ log/
 logs/
 tmp/
 build/**
+
+# Local data-stem mount (see mnt/.gitkeep; force-add: git add -f mnt/.gitkeep)
+mnt/*
+
+# dia:end
