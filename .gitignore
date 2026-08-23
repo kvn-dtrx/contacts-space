@@ -6,17 +6,17 @@
 
 # dia:begin gitignore/base.ignore
 
-# Base
+# --- Base ---
 
 # macOS
-._*
 .AppleDouble
 .DS_Store
 .LSOverride
 .Spotlight-V100
 .Trashes
-* 2
-* 2.*
+._*
+* [0-9]
+* [0-9].*
 * copy
 * copy.*
 *.nosync/
@@ -32,19 +32,48 @@ Desktop.ini
 ehthumbs.db
 Thumbs.db
 
-# Logs and temporary files
+# Logs, temporary files, regenerable cache
 *.bak
 *.bak[0-9]*
+*.bkp
+*.cache
 *.log
+*.old
+*.swn
+*.swns
 *.swo
 *.swp
 *.tmp
+*_tmp.*
+build/
+cache/
+.cache/
 log/
+.log/
 logs/
+.logs/
 tmp/
-build/**
+.tmp/
 
-# Local data-stem mount (see mnt/.gitkeep; force-add: git add -f mnt/.gitkeep)
-mnt/*
+# Local mountpoints
+mnt/
+mount/
+mounts/
+
+# Scripting-language artefacts
+*.py[cod]
+*.rbc
+.ruby-lsp/
+__pycache__/
+
+# Local environment variables
+.env
+.env.*
+env/
+env.bak/
+
+# Local configuration overrides
+*.local
+*.local.*
 
 # dia:end
