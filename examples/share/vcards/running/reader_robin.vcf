@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:urn:uuid:22222222-2222-4222-8222-222222222222
+FN:Robin Reader
+N:Reader;Robin;;;
+EMAIL;TYPE=home:robin.reader@example.invalid
+NOTE:Fictional demonstration contact.
+END:VCARD

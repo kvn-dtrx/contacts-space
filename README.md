@@ -11,6 +11,9 @@ repräsentiert. Lässt sich eine regelmäßige Kommunikation mit einer Person
 behaupten, befindet sich die korrespondierende Datei im Unterordner
 `running/`, andernfalls in `archive/`.
 
+Jede vCard führt ein beständiges `UID:urn:uuid:…`; der Sortierer ordnet dieses
+Feld unmittelbar nach `VERSION` ein.
+
 ## Architektur
 
 Dieses Repositorium enthält das **Workspace-Werkzeug** zur Kontaktverwaltung
@@ -41,3 +44,7 @@ make add CONTACTS_DIR=example/vcards
 ## Colophon
 
 **Author:** Kevin Dietrich
+
+## Example Library
+
+See [the example library](examples/README.md) for self-contained sample data, its format, and local usage.

@@ -11,6 +11,7 @@ BEGIN {
     n = 0
     order[++n] = "BEGIN:VCARD"
     order[++n] = "VERSION"
+    order[++n] = "UID"
     order[++n] = "FN"
     order[++n] = "N"
     order[++n] = "ADR;TYPE=work"
@@ -54,6 +55,9 @@ function line_key(line,    pos) {
 
 function line_rank(line,    key) {
     key = line_key(line)
+    if (key == "END:VCARD") {
+        return 2000
+    }
     if (key in rank) {
         return rank[key]
     }
