@@ -7,8 +7,8 @@
 set shell := ["bash", "-eu", "-o", "pipefail", "-c"]
 
 # Location of the private vCard collection (holds running/ and archive/)
-# Override: just sync contacts-dir=/path/to/contacts/vcf
-contacts-dir := env_var_or_default("CONTACTS_DIR", "data/vcf")
+# Override: just sync contacts-dir=/path/to/contacts/
+contacts-dir := env_var_or_default("CONTACTS_DIR", "mnt/data/share/vcards")
 
 # Shows available recipes
 default:
