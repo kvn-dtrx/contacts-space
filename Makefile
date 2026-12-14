@@ -17,12 +17,12 @@ help: ## Displays available targets with description
 	awk 'BEGIN {FS = ":.*?## "}; {printf "  %-13s: %s\n", $$1, $$2}'
 
 purge: ## Deletes all contacts in Apple's address book
-	@scripts/purge-contacts.applescript
+	@bin/purge-contacts.applescript
 
 add: ## Adds all contacts from CONTACTS_DIR/running
-	@scripts/add-contacts.sh "$(CONTACTS_DIR)/running"
+	@bin/add-contacts.sh "$(CONTACTS_DIR)/running"
 
 sync: purge add ## Synchronises Apple's address book with all contacts from CONTACTS_DIR/running
 
 sort: ## Sorts keys in all vCards under CONTACTS_DIR
-	@scripts/sort-vcf.sh "$(CONTACTS_DIR)/running" "$(CONTACTS_DIR)/archive"
+	@bin/sort-vcf.sh "$(CONTACTS_DIR)/running" "$(CONTACTS_DIR)/archive"

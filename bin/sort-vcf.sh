@@ -33,13 +33,13 @@ gitdir="$(find_mtdt_root "${scriptdir}")"
     exit 1
 }
 
+mkdir -p "${gitdir}/build"
 tmp="$(mktemp "${gitdir}/build/sort-vcf.XXXXXX")"
 trap 'rm -f "${tmp}"' EXIT
-mkdir -p "${gitdir}/build"
 
 find "${@}" -type f -iname "*.vcf" |
     while IFS="" read -r vcf_path; do
-        awk -f "${gitdir}/scripts/_sort-vcf.awk" "${vcf_path}" > "${tmp}"
+        awk -f "${gitdir}/bin/_sort-vcf.awk" "${vcf_path}" > "${tmp}"
         mv "${tmp}" "${vcf_path}"
         tmp="$(mktemp "${gitdir}/build/sort-vcf.XXXXXX")"
     done

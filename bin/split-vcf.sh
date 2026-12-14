@@ -46,7 +46,7 @@ find "${@}" -type f -iname "*.vcf" |
         }
         tar_dir="${gitdir}/build/${base}"
         mkdir -p "${tar_dir}"
-        awk -f "${gitdir}/scripts/_split-vcf.awk" \
+        awk -f "${gitdir}/bin/_split-vcf.awk" \
             -v tar_dir="${tar_dir}" \
             build/concat.vcf
         # -f "${src_path}"

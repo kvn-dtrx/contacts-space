@@ -35,10 +35,10 @@ make sync
 
 Ohne explizite Angabe nutzt das Werkzeug den lokalen Standardpfad `data/vcf`.
 
-Zum Ausprobieren stehen synthetische Beispielkontakte unter `example/vcards/` bereit:
+Zum Ausprobieren stehen synthetische Beispielkontakte unter `examples/vcards/` bereit:
 
 ```sh
-make add CONTACTS_DIR=example/vcards
+make add CONTACTS_DIR=examples/vcards
 ```
 
 ## Colophon
