@@ -7,9 +7,9 @@
 # Location of the private vCard collection (holds running/ and archive/).
 # Kept in a separate, private repository. Override per invocation or via env:
 #   make add CONTACTS_DIR=/path/to/contacts/vcf
-CONTACTS_DIR ?= data/vcf
+CONTACTS_DIR ?= mnt/data/share/vcards
 
-.PHONY: help purge add sync sort
+.PHONY: help purge export add sync sort
 
 help: ## Displays available targets with description
 	@printf "Available targets for make:\n"
@@ -18,6 +18,9 @@ help: ## Displays available targets with description
 
 purge: ## Deletes all contacts in Apple's address book
 	@bin/purge-contacts.applescript
+
+export: ## Prepares build/concat.vcf without changing the address book
+	@python3 bin/prepare-vcards.py "$(CONTACTS_DIR)/running" --output build/concat.vcf
 
 add: ## Adds all contacts from CONTACTS_DIR/running
 	@bin/add-contacts.sh "$(CONTACTS_DIR)/running"

@@ -35,9 +35,6 @@ gitdir="$(find_mtdt_root "${scriptdir}")"
 tmpvcf="${gitdir}/build/concat.vcf"
 mkdir -p "$(dirname "${tmpvcf}")"
 
-find -L "${@}" -iname "*.vcf" |
-    while IFS="" read -r vcfpath; do
-        cat "${vcfpath}"
-    done > "${tmpvcf}"
+python3 "${scriptdir}/prepare-vcards.py" "${@}" --output "${tmpvcf}"
 
 "${scriptdir}/_add-contacts.applescript" "${tmpvcf}"

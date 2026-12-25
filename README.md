@@ -33,7 +33,7 @@ export CONTACTS_DIR=/pfad/zu/contacts/vcf
 make sync
 ```
 
-Ohne explizite Angabe nutzt das Werkzeug den lokalen Standardpfad `data/vcf`.
+Ohne explizite Angabe nutzt das Werkzeug den lokalen Standardpfad `mnt/data/share/vcards`.
 
 Zum Ausprobieren stehen synthetische Beispielkontakte unter `examples/vcards/` bereit:
 
@@ -48,3 +48,17 @@ make add CONTACTS_DIR=examples/vcards
 ## Example Library
 
 See [the example library](examples/README.md) for self-contained sample data, its format, and local usage.
+
+## Export and Import Preparation
+
+`just export` (or `make export`) writes `build/concat.vcf` without opening Contacts or changing the address book. `add` and `sync` use the same preparation before import.
+
+The export omits recognised academic name prefixes and suffixes, including `Dr. rer. nat.`, `M.A.` and `PhD`, from the structured `N` property. A matching affix at the edge of `FN` is removed too. Ordinary suffixes such as `Jr.` and `III`, unknown affixes, and the original source vCards are retained. The list of recognised qualifications is in `bin/prepare-vcards.py`.
+
+Multiple `NOTE` properties are combined into one multiline note, using vCard newline escapes, because Apple Contacts retains only the last separate note on import. Existing escapes and folded text are preserved; generated lines use UTF-8-safe folding and CRLF endings.
+
+Preparation tests use synthetic contacts and do not touch the system address book:
+
+```sh
+python3 -m unittest discover -s tests
+```

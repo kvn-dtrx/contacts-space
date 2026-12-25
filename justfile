@@ -18,6 +18,10 @@ default:
 purge:
     @bin/purge-contacts.applescript
 
+# Prepares build/concat.vcf without changing the address book
+export:
+    @python3 bin/prepare-vcards.py "{{contacts-dir}}/running" --output build/concat.vcf
+
 # Adds all contacts from contacts-dir/running
 add:
     @bin/add-contacts.sh "{{contacts-dir}}/running"
